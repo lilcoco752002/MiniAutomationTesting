@@ -1,0 +1,25 @@
+{
+  "login_scenarios": [
+    {
+      "test_id": "TC01_Successful_Login",
+      "username": "tomsmith",
+      "password": "SuperSecretPassword!",
+      "expected_url_part": "secure",
+      "case_type": "positive"
+    },
+    {
+      "test_id": "TC02_Invalid_Password",
+      "username": "tomsmith",
+      "password": "wrong_password",
+      "expected_error": "Your username is invalid!",
+      "case_type": "negative"
+    },
+    {
+      "test_id": "TC03_Empty_Username",
+      "username": "",
+      "password": "SuperSecretPassword!",
+      "expected_error": "Your username is invalid!",
+      "case_type": "negative"
+    }
+  ]
+}
